@@ -7,8 +7,6 @@ import tkinter as tk
 #
 # Qué hace: registra tareas (nombre, días restantes e importancia),
 # las ordena de mayor a menor prioridad y las guarda en tareas.txt.
-# Los comentarios que dicen "NUEVO" marcan lo que NO viene en
-# la guía de la maestra; están explicados en el documento.
 # =========================================================
 
 # Aquí se guardan las tareas mientras el programa está abierto.
